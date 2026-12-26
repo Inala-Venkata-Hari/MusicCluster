@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "MusicCluster",
+  "version": "0.7.0",
+  "description": "Group your liked music into playlists.",
+  "permissions": ["tabs", "cookies", "scripting"],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "host_permissions": ["https://music.youtube.com/*", "http://127.0.0.1:8000/*"],
+  "content_scripts": [{
+    "matches": ["https://music.youtube.com/playlist*"],
+    "js": ["importer.js"]
+  }]
+}

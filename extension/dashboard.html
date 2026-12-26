@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MusicCluster playlists</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">MUSICCLUSTER</p>
+      <h1>Review your groups</h1>
+      <p id="summary" role="status">Loading your imported songs…</p>
+    </div>
+    <div class="actions">
+      <button id="musicLogin">Sign in to YouTube Music</button>
+      <button id="publish" class="primary" disabled>Create YouTube Music playlists</button>
+    </div>
+  </header>
+  <p id="message" role="status" aria-live="polite">Sign into YouTube Music in this browser before publishing.</p>
+  <main id="groups"></main>
+  <section id="pending-section" hidden>
+    <h2>Needs individual review</h2>
+    <p class="review-note">These songs did not clearly match an existing playlist. Choose a playlist for each song or create a separate playlist for that song.</p>
+    <div id="pending-groups"></div>
+  </section>
+  <script src="dashboard.js"></script>
+</body>
+</html>
